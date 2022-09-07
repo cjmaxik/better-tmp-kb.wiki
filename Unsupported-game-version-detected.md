@@ -26,7 +26,15 @@
 
 ![image](https://user-images.githubusercontent.com/1501705/188931572-02d615d4-3707-4b8b-a277-0069da4b3c65.png)
 
-7. Try to launch TruckersMP again. If nothing changed, please proceed with the next solution below. If TruckersMP works, you're done with this article.
+7. If the version there is the one required already, please proceed immediately with the next solution below. Otherwise, close the window and follow the next step.
+
+8. At the bottom of Steam window, you will see Downloads label, click on it.
+
+![image](https://user-images.githubusercontent.com/1501705/188935759-adb521a9-82a5-4f34-ac5e-15182a5e07ca.png)
+
+9. If you see the game updating / patching, you need to wait for it to complete before proceeding further. 
+
+10. Try to launch TruckersMP again. If nothing changed, please proceed with the next solution below. If TruckersMP works, you're done with this article.
 
 ***
 
