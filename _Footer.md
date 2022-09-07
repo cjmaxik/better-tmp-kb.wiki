@@ -1,0 +1,1 @@
+_This knowledge base is licensed under [Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). Wiki authors are not associated or affiliated by TruckersMP, SCS Software or other brands mentioned._
