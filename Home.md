@@ -3,6 +3,9 @@
 ## What is this Wiki?
 We are trying to make a comprehensive TruckersMP manual, including a rework of the official Knowledge Base.
 
+## How to navigate?
+Use "Page" block at the right. There is even a search!
+
 ## How to help us?
 If you have something to add up or correct, use [Pull Requests](https://github.com/cjmaxik/better-tmp-kb/pulls) feature.
 
