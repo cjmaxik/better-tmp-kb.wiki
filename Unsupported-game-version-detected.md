@@ -3,7 +3,7 @@
 
 ***
 
-**NOTE: This article has THREE solutions to this issue. You must try the first one BEFORE trying the second one.**
+**NOTE: This article has THREE solutions to this issue. You must try them one by one until the issue is fixed.**
 
 ## First solution
 1. Launch **Steam** on your computer
